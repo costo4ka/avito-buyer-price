@@ -1,0 +1,39 @@
+# data of the competition: dialogues must not get into the repository
+data/*
+!data/README.md
+
+# weights, adapters, models
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+*.gguf
+preds/*/adapter_*/
+.hf/
+
+# predictions: only the packed files that build the answer
+preds/**/*.pkl
+preds/**/*.part
+preds/**/sample_*
+*.npy
+*.npz
+*.parquet
+
+# everything that the scripts create
+outputs/
+work/
+logs/
+*.log
+*.jsonl
+*.csv
+
+# environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.idea/
+.vscode/
+.DS_Store
